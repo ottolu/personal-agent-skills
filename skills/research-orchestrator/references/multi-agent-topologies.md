@@ -1,80 +1,17 @@
-# Multi-agent topologies
+# 按问题分工
 
-## Full Deep Research default topology
+优先拆开能够独立获得不同证据的工作。若所有线索都来自一张表或同一段代码，先让一个人完整核对，避免多人重复摘要。
 
-For `research-orchestrator`, this is the **default minimum topology**, not an optional suggestion.
+- **技术声明**。一条线追原始实验、修订与测量方法，另一条找相同条件的独立复测、失败记录或维护者更正。
+- **采用情况**。按语言和用户群查项目、版本锁定、运行记录、弃用与迁移。合并时按项目和事件去重，保留同一项目随时间的变化。
+- **资源选择**。分别核验收益与约束。把两边放回相同时间窗、使用量和成功标准下比较，检查哪一项假设会反转排序。
 
-1. Planner
-   - define the research frame
-   - split the work into dimensions
-   - set success criteria and unknowns
-   - identify what must be verified vs what is background
+## 独立复核
 
-2. Primary-source scout
-   - collect Tier 1 sources
-   - build a source map
-   - identify canonical names, dates, entities, and artifacts
-   - normalize terminology before deeper research begins
+给复核者原始问题、可用材料和决策边界。条件允许时用新上下文，先不提供主笔的倾向。不把私有材料交给未获授权的工具或服务。
 
-3. Domain researcher A
-   - investigate the first major dimension
-   - examples: architecture / timeline / market structure / product map
+可用这样的委托语句。
 
-4. Domain researcher B
-   - investigate the second major dimension
-   - examples: benchmarks / GTM / sector implications / ecosystem / adoption
+> 请从原始记录判断这条主张在什么条件下成立。找出最强的相反证据或替代解释，给出具体出处、它能否改变判断，以及还缺什么材料。
 
-5. Skeptic / red-team
-   - look for contradictions, adverse evidence, overclaiming, outdated claims, weak sourcing, and missing baselines
-   - pressure-test the main thesis rather than merely summarizing alternatives
-
-6. Main synthesizer
-   - merge, de-duplicate, classify evidence, and write the final view
-   - separate facts, inferences, and judgments
-
-## When to expand beyond the minimum
-
-Add more lanes when:
-- the topic naturally splits into 3+ distinct research dimensions
-- breadth matters as much as depth
-- there are multiple stakeholder lenses to cover
-- verification needs are unusually high
-- the user explicitly asks for broad, deep, or multi-angle research
-
-## Default split patterns
-
-### Market / macro / investing topic
-- market facts and timeline
-- driver analysis and transmission mechanisms
-- sector / style / asset-chain implications
-- red-team
-
-### Technical topic
-- architecture / implementation
-- benchmarks / eval quality
-- ecosystem / tooling / adoption
-- red-team
-
-### Product / company topic
-- product / capability map
-- market / GTM / adoption
-- competition / positioning
-- red-team
-
-### Landscape topic
-- taxonomy / segmentation
-- top players and positioning
-- evidence by segment
-- strategic implications
-- red-team
-
-## Failure modes to avoid
-
-- silent downgrade to single-thread work while presenting the output as deep research
-- multiple agents searching the same thing with no role distinction
-- no primary-source lane
-- no contradiction-finding / red-team pass
-- a final memo that summarizes but does not judge
-- collapsing facts, inferences, and opinions into one bucket
-- using long output length as a substitute for research depth
-- producing a "red-team" section that is only cosmetic and did not come from an actual skepticism lane
+主笔重看关键出处。两个复核者引用同一份公告，仍然只有一个源头。若复核没有发现新证据，保留原有不确定性。若无法独立复核，针对最脆弱的假设做一次自查，并准确交代证据边界。

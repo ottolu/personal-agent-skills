@@ -1,87 +1,10 @@
-# Output Orientations
+# 按读者取舍
 
-Use this file to choose the **output lens** for a Full Deep Research run.
-These are not execution modes. Execution remains **Full Deep Research**.
-The orientation only changes how the final deliverable is framed, prioritized, and written.
+以下是可选写法。优先满足用户指定的格式与长度。
 
-## 1. Exploration-oriented
+- **管理层决策**。开头写建议及其影响。挑一项最有力的依据和一项可能推翻建议的风险，写明采用、试点或暂缓的条件。
+- **对外表述审核**。先判断原话能否使用，直接给可引用的替代句。将对象、测试环境、分母及来源归属写进句子，防止脱离上下文后夸大结论。
+- **技术尽调**。沿着关键主张交代出处、比较条件、复现状态与缺口。对结论不同的实验，先看协议差异，再提出能区分解释的最小复测。
+- **行业与社区调研**。说明覆盖时段、语言、平台和样本来源。并列真实采用、弃用及反例，单列无法判断的部分。样本不具代表性时，避免给出总体满意率。
 
-Use when the goal is to map a space, build a taxonomy, surface open questions, or clarify how a field is structured.
-
-Prioritize:
-- segmentation / taxonomy
-- key entities and clusters
-- major debates or unresolved questions
-- where evidence is sparse or fragmented
-
-Typical output shape:
-- landscape map
-- category definitions
-- representative examples by segment
-- open questions
-- next research directions
-
-## 2. Decision-support-oriented
-
-Use when the user needs to make a choice, allocate resources, compare options, or decide what to prioritize.
-
-Prioritize:
-- options and tradeoffs
-- evidence behind each option
-- risks, constraints, and dependencies
-- recommendation with reasoning
-
-Typical output shape:
-- decision question
-- options compared
-- decision criteria
-- evidence and tradeoffs
-- recommendation
-- what could change the recommendation
-
-## 3. Executive-brief-oriented
-
-Use when the audience is a leader or stakeholder who needs a conclusion-first, low-friction synthesis.
-
-Prioritize:
-- headline conclusion first
-- what matters now
-- why this matters strategically
-- major risks / uncertainties
-- concise action implications
-
-Typical output shape:
-- headline takeaway
-- 3–5 key findings
-- why it matters
-- risks / caveats
-- recommended next moves
-
-## 4. Technical-due-diligence-oriented
-
-Use when the task is to stress-test technical claims, architecture, benchmarks, implementation realism, or deployment risks.
-
-Prioritize:
-- claim-by-claim verification
-- benchmark quality and comparability
-- architecture details and missing pieces
-- implementation constraints
-- hidden assumptions and failure modes
-
-Typical output shape:
-- claims under review
-- primary technical evidence
-- benchmark / eval assessment
-- implementation realism
-- key technical risks
-- bottom-line judgment
-
-## Selection heuristic
-
-Choose the orientation that best matches the downstream use:
-- if the user wants to understand a space -> **exploration-oriented**
-- if the user needs to choose -> **decision-support-oriented**
-- if the user needs a leader-ready memo -> **executive-brief-oriented**
-- if the user needs technical pressure-testing -> **technical-due-diligence-oriented**
-
-If two orientations both matter, pick one as primary and mention the secondary lens in the planning block.
+如果用户只要一句话，把关键限定语放进那句话。详细核查过程可以留在工作记录中。

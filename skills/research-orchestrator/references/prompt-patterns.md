@@ -1,88 +1,17 @@
-# Prompt Patterns
+# 按主张选择核查问题
 
-Use this file as a **request-template library** for Full Deep Research tasks.
-Each template is intentionally compact. Fill in the fields, then adapt for the topic.
+## 模型或论文的数字能否用于对比
 
-## Common fields
+核对预览版与正式版、测试集版本、抽样方式、推理预算、工具和重试次数。检查结果衡量的是仿真还是真机、单次成功还是多次取优。不同测试规模下的平均分变化可能来自样本构成。优先找同集同协议的结果。
 
-Most strong requests should specify:
-- **subject**
-- **objective**
-- **audience**
-- **output format**
-- **scope boundaries**
-- **source preferences**
-- **required skepticism / verification level**
-- **expected deliverable shape**
+## 社区真的在使用吗
 
----
+追查到原始用户、项目、版本、时间和动作。区分下载、部署、跑通示例、接入业务、长期运行与替换其他方案。一个仓库的镜像、转帖和多次发版不能按多个独立项目计数。观察不到完整分母时，只报告可核实的数量或下界。
 
-## 1. Landscape / competitor mapping
+## 投入是否划算
 
-```text
-Research subject: [market / category / topic]
-Objective: map the landscape, key players, segments, and strategic differences
-Audience: [me / leadership / product / investment team]
-Output format: [brief / memo / structured report]
-Scope boundaries: [geography, time range, excluded segments]
-Source preferences: prioritize Tier 1 sources, then credible industry analysis
-Required skepticism: identify hype, missing comparables, and weak evidence
-Expected deliverable: taxonomy, top players by segment, comparison table, strategic implications, red-team section
-```
+把成本换到相同交付单位，列入相关的失败重试、固定投入、人工与迁移成本。把测量值和情景假设分开。若收益由某个未知参数决定，估算临界值，说明实际观测到什么才值得改变方案。
 
-## 2. Technical due diligence
+## 多个来源说法不一
 
-```text
-Research subject: [model / system / architecture / paper / product]
-Objective: verify the technical claims and assess implementation realism
-Audience: [research lead / engineering / CTO / investment team]
-Output format: technical diligence memo
-Scope boundaries: focus on [architecture / benchmarks / deployment / ecosystem]
-Source preferences: prioritize papers, repos, benchmarks, official docs, primary disclosures
-Required skepticism: look for benchmark inflation, hidden assumptions, missing baselines, and deployment gaps
-Expected deliverable: claims under review, technical evidence, benchmark assessment, implementation risks, bottom-line judgment, red-team section
-```
-
-## 3. Product / company research
-
-```text
-Research subject: [company / product]
-Objective: understand capabilities, positioning, adoption, and risks
-Audience: [leadership / strategy / product]
-Output format: decision-support memo
-Scope boundaries: cover [product, GTM, competition, traction] and exclude [x]
-Source preferences: prioritize official materials, launches, filings, product docs, primary interviews when available
-Required skepticism: distinguish company claims from externally verified evidence
-Expected deliverable: capability map, positioning, competition, strengths/weaknesses, risks, recommendation, red-team section
-```
-
-## 4. Market / theme scan
-
-```text
-Research subject: [theme / macro driver / trend]
-Objective: understand what is happening, why it matters, and what implications follow
-Audience: [me / leadership / strategy / investment]
-Output format: executive brief or analytical memo
-Scope boundaries: [time period, markets, assets, sectors]
-Source preferences: prioritize primary data, official releases, and high-quality analysis
-Required skepticism: separate durable drivers from narrative noise
-Expected deliverable: timeline, key drivers, implications, scenarios, uncertainties, red-team section
-```
-
-## 5. Research direction / academic topic survey
-
-```text
-Research subject: [research area / method / subfield]
-Objective: understand the state of the field, main approaches, leading papers, and open problems
-Audience: [researcher / research lead / technical team]
-Output format: structured research survey
-Scope boundaries: cover [subtopics] and exclude [x]
-Source preferences: prioritize papers, benchmarks, repos, and canonical surveys
-Required skepticism: identify benchmark fragility, unclear gains, and unresolved debates
-Expected deliverable: taxonomy, representative works, comparison dimensions, emerging trends, open questions, red-team section
-```
-
-## Usage note
-
-Do not paste these templates mechanically.
-Use them to make the request legible, scoped, and verifiable before the full run begins.
+先找到各自引用的上游材料和日期。确认能否用版本或条件解释差异。无法确定时保留两种说法共有的最窄结论，明确指出哪项原始记录能消除分歧。
